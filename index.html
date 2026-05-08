@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Flor de Canela — Cafetería de Especialidad</title>
+  <meta name="description" content="Flor de Canela es una cadena de cafeterías de especialidad. Descubrí nuestro café artesanal, reservá tu mesa y encontrá el local más cercano.">
+  <meta property="og:title" content="Flor de Canela — Cafetería de Especialidad">
+  <meta property="og:description" content="Café artesanal, gastronomía de autor y una experiencia que nace de Flor de Canela.">
+  <meta property="og:type" content="website">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>☕</text></svg>">
+</head>
+<body>
+
+  <!-- ═══ NAVBAR ═══ -->
+  <nav class="navbar" id="navbar">
+    <div class="container">
+      <a href="#" class="nav-logo">Flor de Canela<span>.</span></a>
+      <ul class="nav-links" id="nav-links">
+        <li><a href="#historia">Nosotros</a></li>
+        <li><a href="#experiencia">Experiencia</a></li>
+        <li><a href="#galeria">Galería</a></li>
+        <li><a href="#reservas">Reservas</a></li>
+        <li><a href="#locales">Locales</a></li>
+      </ul>
+      <a href="#reservas" class="nav-cta">Reservar mesa</a>
+      <button class="hamburger" id="hamburger" aria-label="Menú">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- ═══ HERO ═══ -->
+  <section class="hero" id="hero">
+    <div class="hero-bg"></div>
+    <div class="hero-content">
+      <p class="hero-eyebrow">Cafetería de Especialidad</p>
+      <h1 class="hero-title">Cada taza tiene<br>una <em>Flor de Canela</em></h1>
+      <p class="hero-subtitle">Café de especialidad, gastronomía de autor y un espacio pensado para disfrutar cada momento.</p>
+      <a href="#reservas" class="hero-cta">Reservá tu mesa</a>
+    </div>
+    <div class="hero-scroll">
+      <span>Scroll</span>
+      <div class="hero-scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ═══ HISTORIA ═══ -->
+  <section class="historia" id="historia">
+    <div class="container">
+      <div class="historia-grid">
+        <div class="historia-img reveal-left">
+          <img src="assets/img/coffee-artisanal.png" alt="Preparación artesanal de café de especialidad" loading="lazy">
+        </div>
+        <div class="reveal-right">
+          <p class="section-eyebrow">Nuestra Historia</p>
+          <h2 class="section-title">Del grano a tu taza, cuidamos cada detalle</h2>
+          <div class="divider"></div>
+          <p class="section-desc">
+            Flor de Canela nació de una obsesión por el café perfecto. Trabajamos directamente con productores de América Latina y África, seleccionando granos de especialidad que tostamos en micro-lotes para garantizar frescura y carácter en cada taza.
+          </p>
+          <br>
+          <p class="section-desc">
+            Nuestros locales fueron diseñados como espacios de encuentro — donde la calidez de la madera, la luz natural y el aroma del café recién molido crean una experiencia que va más allá de lo gastronómico.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ EXPERIENCIA ═══ -->
+  <section class="experiencia" id="experiencia">
+    <div class="container">
+      <div style="text-align:center; max-width:600px; margin:0 auto;">
+        <p class="section-eyebrow">La Experiencia</p>
+        <h2 class="section-title">Más que café, una cultura</h2>
+        <div class="divider" style="margin:1.5rem auto;"></div>
+      </div>
+      <div class="exp-grid">
+        <div class="exp-card reveal">
+          <div class="exp-icon">☕</div>
+          <h3>Café de Especialidad</h3>
+          <p>Granos puntuados por encima de 85 en la escala SCA, tostados artesanalmente y preparados por baristas certificados con métodos manuales y espresso de última generación.</p>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon">🍽️</div>
+          <h3>Gastronomía de Autor</h3>
+          <p>Una carta diseñada por chefs que combina productos de estación con técnicas modernas. Brunch, almuerzo y merienda pensados para acompañar cada momento del día.</p>
+        </div>
+        <div class="exp-card reveal">
+          <div class="exp-icon">✨</div>
+          <h3>Espacios Únicos</h3>
+          <p>Cada local tiene su propia personalidad, pero todos comparten la misma filosofía: materiales nobles, diseño consciente y una atmósfera que invita a quedarse.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ GALERÍA ═══ -->
+  <section class="galeria" id="galeria">
+    <div class="container">
+      <div style="text-align:center; max-width:600px; margin:0 auto;">
+        <p class="section-eyebrow">Galería</p>
+        <h2 class="section-title">Momentos en Flor de Canela</h2>
+        <div class="divider" style="margin:1.5rem auto;"></div>
+      </div>
+      <div class="galeria-grid">
+        <div class="galeria-item wide reveal">
+          <img src="assets/img/hero-bg.png" alt="Interior del café" loading="lazy">
+        </div>
+        <div class="galeria-item reveal">
+          <img src="assets/img/coffee-artisanal.png" alt="Café artesanal" loading="lazy">
+        </div>
+        <div class="galeria-item reveal">
+          <img src="assets/img/food-brunch.png" alt="Brunch en Origen" loading="lazy">
+        </div>
+        <div class="galeria-item reveal">
+          <img src="assets/img/cafe-exterior.png" alt="Exterior del local" loading="lazy">
+        </div>
+        <div class="galeria-item wide reveal">
+          <img src="assets/img/food-brunch.png" alt="Mesa servida" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ RESERVAS ═══ -->
+  <section class="reservas" id="reservas">
+    <div class="container">
+      <div class="reservas-wrapper">
+        <div class="reservas-info reveal-left">
+          <p class="section-eyebrow">Reservas</p>
+          <h2 class="section-title">Tu mesa te espera</h2>
+          <div class="divider"></div>
+          <p class="section-desc">Reservá con anticipación para asegurar tu lugar. Aceptamos reservas para desayuno, brunch, almuerzo y merienda en todos nuestros locales.</p>
+          <br>
+          <div class="reservas-detail">
+            <div class="reservas-detail-icon">📞</div>
+            <p><strong>Teléfono</strong><br>+54 11 5555-0100</p>
+          </div>
+          <div class="reservas-detail">
+            <div class="reservas-detail-icon">✉️</div>
+            <p><strong>Email</strong><br>reservas@flordecanela.com</p>
+          </div>
+          <div class="reservas-detail">
+            <div class="reservas-detail-icon">🕐</div>
+            <p><strong>Horarios</strong><br>Lun a Vie 8–20h · Sáb y Dom 9–21h</p>
+          </div>
+        </div>
+        <form class="reservas-form reveal-right" id="reservation-form">
+          <div class="form-group">
+            <label for="res-name">Nombre completo</label>
+            <input type="text" id="res-name" name="name" placeholder="Tu nombre" required>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-email">Email</label>
+              <input type="email" id="res-email" name="email" placeholder="tu@email.com" required>
+            </div>
+            <div class="form-group">
+              <label for="res-phone">Teléfono</label>
+              <input type="tel" id="res-phone" name="phone" placeholder="+54 11 ..." required>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-date">Fecha</label>
+              <input type="date" id="res-date" name="date" required>
+            </div>
+            <div class="form-group">
+              <label for="res-time">Hora</label>
+              <select id="res-time" name="time" required>
+                <option value="" disabled selected>Seleccionar</option>
+                <option>08:00</option><option>08:30</option>
+                <option>09:00</option><option>09:30</option>
+                <option>10:00</option><option>10:30</option>
+                <option>11:00</option><option>11:30</option>
+                <option>12:00</option><option>12:30</option>
+                <option>13:00</option><option>13:30</option>
+                <option>14:00</option><option>14:30</option>
+                <option>15:00</option><option>15:30</option>
+                <option>16:00</option><option>16:30</option>
+                <option>17:00</option><option>17:30</option>
+                <option>18:00</option><option>18:30</option>
+                <option>19:00</option><option>19:30</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="form-group">
+              <label for="res-guests">Comensales</label>
+              <select id="res-guests" name="guests" required>
+                <option value="" disabled selected>Seleccionar</option>
+                <option>1 persona</option>
+                <option>2 personas</option>
+                <option>3 personas</option>
+                <option>4 personas</option>
+                <option>5 personas</option>
+                <option>6 personas</option>
+                <option>7+ personas</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="res-local">Local</label>
+              <select id="res-local" name="local" required>
+                <option value="" disabled selected>Seleccionar</option>
+                <option>Flor de Canela Palermo</option>
+                <option>Flor de Canela Recoleta</option>
+                <option>Flor de Canela Belgrano</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="res-notes">Notas adicionales</label>
+            <textarea id="res-notes" name="notes" placeholder="Alergias, ocasión especial, preferencia de ubicación..."></textarea>
+          </div>
+          <button type="submit" class="form-submit" id="btn-submit">Confirmar reserva</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ LOCALES ═══ -->
+  <section class="locales" id="locales">
+    <div class="container">
+      <div style="text-align:center; max-width:600px; margin:0 auto;">
+        <p class="section-eyebrow">Nuestros Locales</p>
+        <h2 class="section-title">Encontrá tu Flor de Canela</h2>
+        <div class="divider" style="margin:1.5rem auto;"></div>
+        <p class="section-desc" style="margin:0 auto;">Tres locales, una misma filosofía. Cada espacio fue pensado para ofrecer una experiencia única.</p>
+      </div>
+      <div class="locales-grid">
+        <!-- Local 1 -->
+        <div class="local-card reveal">
+          <div class="local-card-img">
+            <img src="assets/img/hero-bg.png" alt="Origen Palermo" loading="lazy">
+            <div class="local-card-badge">Flagship</div>
+          </div>
+          <div class="local-card-body">
+            <h3>Flor de Canela Palermo</h3>
+            <p class="address">Av. Thames 1802, Palermo Soho</p>
+            <div class="local-card-hours">
+              <span><strong>Lun – Vie:</strong> 8:00 – 20:00</span>
+              <span><strong>Sáb – Dom:</strong> 9:00 – 21:00</span>
+            </div>
+            <a href="#" class="local-card-link">Cómo llegar →</a>
+          </div>
+        </div>
+        <!-- Local 2 -->
+        <div class="local-card reveal">
+          <div class="local-card-img">
+            <img src="assets/img/cafe-exterior.png" alt="Origen Recoleta" loading="lazy">
+            <div class="local-card-badge">Nuevo</div>
+          </div>
+          <div class="local-card-body">
+            <h3>Flor de Canela Recoleta</h3>
+            <p class="address">Av. Alvear 1456, Recoleta</p>
+            <div class="local-card-hours">
+              <span><strong>Lun – Vie:</strong> 8:00 – 20:00</span>
+              <span><strong>Sáb – Dom:</strong> 9:00 – 21:00</span>
+            </div>
+            <a href="#" class="local-card-link">Cómo llegar →</a>
+          </div>
+        </div>
+        <!-- Local 3 -->
+        <div class="local-card reveal">
+          <div class="local-card-img">
+            <img src="assets/img/food-brunch.png" alt="Origen Belgrano" loading="lazy">
+          </div>
+          <div class="local-card-body">
+            <h3>Flor de Canela Belgrano</h3>
+            <p class="address">Av. Cabildo 2100, Belgrano</p>
+            <div class="local-card-hours">
+              <span><strong>Lun – Vie:</strong> 8:00 – 20:00</span>
+              <span><strong>Sáb – Dom:</strong> 9:00 – 21:00</span>
+            </div>
+            <a href="#" class="local-card-link">Cómo llegar →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ═══ FOOTER ═══ -->
+  <footer class="footer" id="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#" class="nav-logo">Flor de Canela<span>.</span></a>
+          <p>Café de especialidad, gastronomía de autor y espacios diseñados para conectar.</p>
+          <div class="footer-social">
+            <a href="#" aria-label="Instagram">IG</a>
+            <a href="#" aria-label="TikTok">TK</a>
+            <a href="#" aria-label="WhatsApp">WA</a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Navegación</h4>
+          <ul>
+            <li><a href="#historia">Nosotros</a></li>
+            <li><a href="#experiencia">Experiencia</a></li>
+            <li><a href="#galeria">Galería</a></li>
+            <li><a href="#reservas">Reservas</a></li>
+            <li><a href="#locales">Locales</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Locales</h4>
+          <ul>
+            <li><a href="#locales">Palermo</a></li>
+            <li><a href="#locales">Recoleta</a></li>
+            <li><a href="#locales">Belgrano</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li><a href="mailto:hola@flordecanela.com">hola@flordecanela.com</a></li>
+            <li><a href="tel:+541155550100">+54 11 5555-0100</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Flor de Canela Cafetería. Todos los derechos reservados.</p>
+        <p>Hecho con ☕ y dedicación</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
